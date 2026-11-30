@@ -60,3 +60,9 @@ O script de estrutura segue esta ordem de dependências:
 Os scripts de `UPDATE` e `DELETE` usam `RETURNING` para mostrar as linhas afetadas e `SET CONSTRAINTS ALL IMMEDIATE` para executar as validações adiadas antes do `ROLLBACK`. O `ROLLBACK` desfaz as alterações de teste, permitindo repetir a avaliação sem recarregar os dados.
 
 O teste de integridade apresenta os resultados como mensagens `NOTICE` e sinaliza como erro qualquer operação aceita indevidamente ou rejeitada pelo motivo errado. A base é didática: os gatilhos verificam regras entre tabelas com consultas globais, adequadas à pequena carga de teste.
+
+
+
+## Autor
+
+Desenvolvido por **Henrique Santos** como atividade prática da graduação em Análise e Desenvolvimento de Sistemas.
