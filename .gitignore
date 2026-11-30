@@ -1,0 +1,10 @@
+# Configuração local e credenciais
+.env
+.env.*
+!.env.example
+
+# Arquivos locais de editores e do sistema operacional
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
